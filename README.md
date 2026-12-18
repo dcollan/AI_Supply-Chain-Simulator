@@ -88,7 +88,7 @@ pyvis, networkx, plotly, matplotlib
 
 Easily deploy on Streamlit Cloud:
 Connect GitHub repo
-Set main file as streamlit_app.py
+Set main file as main_code.py
 Use Python version ≥ 3.10
 
 ### 6. License

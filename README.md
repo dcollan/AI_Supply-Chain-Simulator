@@ -69,10 +69,10 @@ Seamlessly integrates forecasting, simulation, optimization, and explainability 
 ## 3️. Getting Started
 
 ```bash
-git clone https://github.com/your-username/supply-chain-simulator.git
-cd supply-chain-simulator
+git clone https://github.com/your-username/AI_Supply-Chain-Simulator.git
+cd AI_Supply-Chain-Simulator
 pip install -r requirements.txt
-streamlit run streamlit_app.py
+streamlit run main_code.py
 ```
 
 ### 4. Requirements
